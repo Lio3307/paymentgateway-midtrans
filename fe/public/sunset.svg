@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 410">
+<defs>
+ <linearGradient id="sky" x2="0" y2="1"><stop stop-color="#4934ba"/><stop offset=".32" stop-color="#b365d3"/><stop offset=".56" stop-color="#ff7292"/><stop offset=".76" stop-color="#ffad54"/></linearGradient>
+ <linearGradient id="water" x2="0" y2="1"><stop stop-color="#ff9273"/><stop offset=".43" stop-color="#bc509a"/><stop offset="1" stop-color="#392182"/></linearGradient>
+ <filter id="grain"><feTurbulence type="fractalNoise" baseFrequency=".65" numOctaves="3" stitchTiles="stitch"/></filter>
+ <path id="leaf" d="M0 0Q54 -57 110 2L93 -6L98 1L80 -10L83 -4L63 -14L67 -6L51 -13L54 -7L37 -11L41 -6L24 -7L29 -3Z"/>
+ <g id="palm" fill="#211451">
+ <path d="M-50 224Q11 91 0 0Q20 96 -30 224Z"/>
+ <use href="#leaf"/><use href="#leaf" transform="rotate(37) scale(.93)"/><use href="#leaf" transform="rotate(70) scale(.72)"/><use href="#leaf" transform="rotate(-40) scale(.87)"/><use href="#leaf" transform="scale(-1 1) rotate(-24)"/><use href="#leaf" transform="scale(-1 1) rotate(16)"/><use href="#leaf" transform="scale(-1 1) rotate(54) scale(.78)"/>
+ </g>
+</defs>
+<path fill="url(#sky)" d="M0 0h500v410H0z"/>
+<circle cx="273" cy="301" r="84" fill="#ffea99"/>
+<path fill="#fd99a1" d="M0 235l224 6-224 3m500 7-182 5 182 2M0 269l298 4-298 3"/>
+<path fill="#be518c" d="M0 257Q32 235 100 267L196 300L221 309H0M500 230L414 258L380 285L307 310H500"/>
+<path fill="#763497" d="M0 244L118 273L142 292L204 310H0M500 263L430 271L402 292L339 310H500"/>
+<path fill="url(#water)" d="M0 308h500v102H0z"/>
+<path fill="#ffce82" d="M185 308h180l-88 5 66 2-115 4 93 2-82 5 67 5-80 2 59 2-31 5 52 3-90 1 52-6-77-7 65-4-55-4 34-8zM242 352l66-3-24 5zM223 363l61-4-15 6z"/>
+<path fill="#362075" d="M0 264L82 293L156 306L172 316H0M500 287L423 300L381 317H500M0 334l230 12L0 340m500-11-178 8 178-3M0 359l342 17L0 369m500-11-200 9 200-4"/>
+<use href="#palm" transform="translate(47 210) rotate(6) scale(1.25)"/><use href="#palm" transform="translate(107 302) scale(.65)"/><use href="#palm" transform="translate(469 245) scale(-1 1) rotate(9)"/><use href="#palm" transform="translate(404 310) scale(-.52 .52)"/>
+<path fill="#211451" d="M0 316Q130 367 220 393Q344 402 500 328V410H0Z"/>
+<path fill="none" stroke="#452063" stroke-width="2.4" d="M335 209q10-3 16 5 5-10 15-11m-63 24q6-1 10 4 4-7 11-7m41 10q7-2 12 4 4-7 9-8"/>
+<path filter="url(#grain)" opacity=".28" d="M0 0h500v410H0z"/>
+</svg>

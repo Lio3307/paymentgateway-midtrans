@@ -1,0 +1,66 @@
+@import 'tailwindcss';
+@import '@fontsource-variable/dm-sans';
+@import '@fontsource-variable/archivo';
+
+@theme {
+  --font-sans: 'DM Sans Variable', sans-serif;
+  --font-display: 'Archivo Variable', sans-serif;
+  --color-ink: #19172d;
+  --color-muted: #676579;
+  --color-brand: #603af0;
+  --color-line: #e1e0ea;
+}
+body {
+  background: #f8f8fc;
+  color: var(--color-ink);
+}
+button:enabled,
+label:has(input:enabled) {
+  cursor: pointer;
+}
+button:disabled {
+  opacity: 0.48;
+}
+:focus-visible,
+label:has(input:focus-visible) {
+  outline: 3px solid #927aff;
+  outline-offset: 3px;
+}
+.ticket {
+  filter: drop-shadow(0 10px 18px #28196612) drop-shadow(0 2px 2px #2819660a);
+}
+.ticket-details {
+  --edge: 100%;
+}
+.stub,
+.ticket-details {
+  mask:
+    radial-gradient(circle at 0 var(--edge, 0%), transparent 11px, black 12px)
+      left / 51% 100% no-repeat,
+    radial-gradient(
+        circle at 100% var(--edge, 0%),
+        transparent 11px,
+        black 12px
+      )
+      right / 51% 100% no-repeat;
+}
+.barcode {
+  background: repeating-linear-gradient(
+    90deg,
+    #201c37 0 2px,
+    transparent 2px 4px,
+    #201c37 4px 5px,
+    transparent 5px 7px,
+    #201c37 7px 11px,
+    transparent 11px 14px,
+    #201c37 14px 15px,
+    transparent 15px 16px,
+    #201c37 16px 19px,
+    transparent 19px 23px
+  );
+}
+@media (prefers-reduced-motion: reduce) {
+  * {
+    transition: none !important;
+  }
+}
