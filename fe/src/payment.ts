@@ -8,8 +8,12 @@ export async function createPayment(ticketType: string, quantity: number) {
   })
 
   if (!response.ok) {
+    const error = await response.json().catch(() => null)
+    if (typeof error?.message === 'string') {
+      throw new Error(error.message)
+    }
     throw new Error(
-      'Check that Express is running on port 3000 and POST /api/payments is ready.',
+      `Checkout request failed (HTTP ${response.status}). Check Express on port 3000 and POST /api/payments.`,
     )
   }
 
