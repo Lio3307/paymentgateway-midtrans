@@ -15,11 +15,13 @@
     "@types/express": "^5",
     "@types/midtrans-client": "^1.4.0",
     "@types/node": "^26",
+    "@types/pg": "^8.23.1",
     "typescript": "^7.1.2"
   },
   "dependencies": {
     "express": "^5.1.0",
-    "midtrans-client": "^1.4.3"
+    "midtrans-client": "^1.4.3",
+    "pg": "^8.23.1"
   },
   "engines": {
     "node": ">=24"

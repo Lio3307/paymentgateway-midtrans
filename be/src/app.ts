@@ -1,4 +1,5 @@
 import express from 'express'
+import { pool } from './config/database.ts'
 import { randomUUID } from 'node:crypto'
 import { snap } from './config/midtrans.ts'
 
@@ -13,6 +14,27 @@ type PaymentRequest = {
 
 app.get('/health', (_req, res) => {
   res.json({ status: 'ok' })
+})
+
+app.get('/api/orders', async (_req, res) => {
+  try {
+    const result = await pool.query(
+      'SELECT * FROM orders ORDER BY created_at DESC'
+    )
+
+    return res.status(200).json({
+      data: result.rows,
+    })
+  } catch (error) {
+    console.error(
+      'Database query failed:',
+      error instanceof Error ? error.message : 'Unknown error',
+    )
+
+    return res.status(500).json({
+      message: 'Failed to retrieve orders',
+    })
+  }
 })
 
 const ticketPrices = {
